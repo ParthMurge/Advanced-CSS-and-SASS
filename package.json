@@ -1,0 +1,14 @@
+{
+  "name": "natours",
+  "version": "1.0.0",
+  "description": "Landing Page for Tours",
+  "main": "index.js",
+  "scripts": {
+    "compile-scss": "node-sass scss/main.scss css/style.css -w"
+  },
+  "author": "Parth",
+  "license": "ISC",
+  "devDependencies": {
+    "node-sass": "^9.0.0"
+  }
+}
